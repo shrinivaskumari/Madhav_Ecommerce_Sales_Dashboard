@@ -158,7 +158,7 @@ These interactive controls allow users to drill down into specific business segm
 
 > **Madhav Ecommerce Sales Dashboard**
 
-![Dashboard Preview](dashboard.png)
+![Dashboard Preview](Madhav Ecommerce Sales Dashboard.png)
 
 > **Note:** Replace `dashboard.png` with your dashboard screenshot filename if it is different.
 
